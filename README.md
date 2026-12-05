@@ -57,6 +57,10 @@ jupyter notebook
 - Class imbalance is not handled explicitly; try class-weighted loss or oversampling.
 - Try stronger backbones (EfficientNet, ViT) and separate tumor-type classification from tumor vs. no-tumor detection.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
